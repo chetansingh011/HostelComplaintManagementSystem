@@ -1,0 +1,30 @@
+# Compiled class files
+bin/
+*.class
+*.jar
+!lib/mysql-connector-j.jar
+
+# Log files
+*.log
+
+# Sensitive credentials
+config/db.properties
+config/db.properties.local
+
+# Temporary files
+sources.txt
+uploads/*
+!uploads/.gitkeep
+
+# Operating System files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
